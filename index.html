@@ -1,520 +1,189 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Karthikeyan P A | Automation Test Engineer</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <style>
-    
-    html {
-  scroll-behavior: smooth;
-}
-
-  body {
-    font-family: Arial, Helvetica, sans-serif;
-    margin: 0;
-    background-color: #f4f6f8;
-    color: #333;
-    line-height: 1.6;
-  }
-
-  header {
-    background: #0f172a;
-    color: #ffffff;
-    padding: 15px 20px; /* reduced height */
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-  }
-
-    .card p {
-  margin-bottom: 14px;
-  line-height: 1.7;
-}
-
-    .card ul {
-  padding-left: 18px;
-  margin-top: 10px;
-}
-
-.card li {
-  margin-bottom: 8px;
-}
-
-  .header-left h1 {
-  margin: 0;
-  font-size: 22px;
-}
-
-.header-left p {
-  margin: 2px 0 0;
-  font-size: 14px;
-  opacity: 0.85;
-}
-
-  .header-content {
-    max-width: 1100px;
-    margin: auto;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-  }
-
-  nav a {
-    margin-left: 15px;
-    color: #ffffff;
-    font-size: 14px;
-    text-decoration: none;
-  }
-
-  nav a:hover {
-  opacity: 0.75;
-}
-    nav a.active {
-  border-bottom: 2px solid #93c5fd;
-  padding-bottom: 2px;
-}
-
-    .header-content.center {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-}
-
-.header-content.center h1 {
-  margin: 0;
-  font-size: 22px;
-}
-
-.header-content.center p {
-  margin: 4px 0 8px;
-  font-size: 14px;
-  opacity: 0.85;
-}
-
-.header-content.center nav a {
-  margin: 0 10px;
-  font-size: 14px;
-}
-
-  section {
-  max-width: 1000px;
-  margin: auto;
-  padding: 50px 20px;
-}
-
-  .card {
-    background: #ffffff;
-    padding: 20px;
-    margin-bottom: 40px;
-    border-radius: 8px;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
-    scroll-margin-top: 110px;
-  }
-    .card h2 {
-  margin-top: 0;
-  margin-bottom: 16px;
-}
-
-
-  footer {
-  background: #0f172a;
-  color: #ffffff;
-  text-align: center;
-  padding: 15px 10px; /* matches header */
-}
-
-.footer-content p {
-  margin: 4px 0;
-  font-size: 14px;
-}
-
-footer a {
-  color: #93c5fd;
-  text-decoration: none;
-}
-
-footer a:hover {
-  opacity: 0.8;
-}
-    .about-hero {
-  background: #eef2ff;
-  border-left: 4px solid #2563eb;
-}
-
-
-    @media (max-width: 600px) {
-  .header-content.center nav {
-    display: flex;
-    flex-wrap: nowrap;          /* force single line */
-    overflow-x: auto;           /* allow horizontal scroll */
-    white-space: nowrap;
-    width: 100%;
-    justify-content: center;
-    -webkit-overflow-scrolling: touch;
-  }
-
-  .header-content.center nav::-webkit-scrollbar {
-    display: none;              /* hide scrollbar */
-  }
-
-  .header-content.center nav a {
-    margin: 0 10px;
-    flex-shrink: 0;             /* prevent shrinking */
-  }
-}
-
-#backToTop {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  background: #0f172a;
-  color: #ffffff;
-  border: none;
-  border-radius: 50%;
-  width: 40px;
-  height: 40px;
-  font-size: 18px;
-  cursor: pointer;
-  display: none;
-  z-index: 1000;
-}
-
-#backToTop:hover {
-  opacity: 0.85;
-}
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Karthikeyan P A — Automation Test Engineer with 4+ years of experience in Selenium, Java, TestNG and Jenkins.">
+<meta name="theme-color" content="#0f172a">
+<title>Karthikeyan P A | Automation Test Engineer</title>
+<style>
+:root{--navy:#0f172a;--blue:#2563eb;--text:#1e293b;--muted:#64748b;--bg:#f1f5f9;--line:#e2e8f0;--header:76px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 20px)}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 Inter,"Segoe UI",Arial,sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+header{position:sticky;top:0;z-index:10;background:var(--navy);color:white;box-shadow:0 4px 18px #0f172a24}
+.header-inner{width:min(1120px,calc(100% - 40px));min-height:var(--header);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{flex-shrink:0;color:white}.brand:hover{text-decoration:none}.brand strong{display:block;font-size:1.1rem;line-height:1.3}.brand small{color:#cbd5e1}
+nav{display:flex;gap:4px;align-items:center}nav a{position:relative;color:#cbd5e1;padding:9px 8px;font-size:.86rem;white-space:nowrap}nav a:hover,nav a.active{color:white;text-decoration:none}nav a.active:after{content:"";position:absolute;left:8px;right:8px;bottom:2px;height:2px;background:#60a5fa;border-radius:2px}
+.container{width:min(1000px,calc(100% - 40px));margin:32px auto 55px}
+.hero{position:relative;overflow:hidden;padding:52px 46px;color:white;background:linear-gradient(130deg,#0f172a,#172554 60%,#1d4ed8);border-radius:20px;box-shadow:0 12px 30px #0f172a12}
+.hero:after{content:"";position:absolute;width:280px;height:280px;right:-90px;top:-110px;border:1px solid #ffffff25;border-radius:50%;box-shadow:0 0 0 35px #ffffff09,0 0 0 75px #ffffff08}
+.hero-content{position:relative;z-index:1;max-width:720px}.eyebrow,.kicker{font-size:.75rem;font-weight:750;letter-spacing:1.4px;text-transform:uppercase;color:#60a5fa}
+.hero .eyebrow{color:#bfdbfe}h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.12;margin:10px 0}.subtitle{font-size:1.2rem;color:#dbeafe;font-weight:600}.hero p{color:#e2e8f0}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}.button{display:inline-block;padding:9px 16px;border-radius:8px;font-weight:700;font-size:.9rem}.primary{background:white;color:var(--navy)}.secondary{border:1px solid #ffffff70;color:white}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 26px}.stat,.card{background:white;border:1px solid var(--line);box-shadow:0 8px 24px #0f172a0c}.stat{padding:16px 20px;border-radius:12px}.stat strong{display:block;font-size:1.45rem;color:var(--navy)}.stat span{font-size:.86rem;color:var(--muted)}
+.card{margin:18px 0;padding:28px 30px;border-radius:15px;scroll-margin-top:calc(var(--header) + 18px)}h2{margin:0 0 18px;color:var(--navy);font-size:1.55rem;line-height:1.3}.kicker{display:block;margin-bottom:5px;color:var(--blue)}h3{margin:0 0 5px;color:#172554;font-size:1.08rem}p{margin:0 0 12px}p:last-child{margin-bottom:0}.muted,.meta{color:var(--muted)}
+.skills,.projects,.contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.skill,.project,.learning,.contact-item{padding:18px;background:#f8fafc;border:1px solid var(--line);border-radius:11px}.skill h3{margin-bottom:10px}.tags{display:flex;flex-wrap:wrap;gap:7px}.tag{padding:5px 9px;border-radius:6px;background:#dbeafe;color:#1e40af;font-size:.8rem;font-weight:650}
+.timeline-item{border-left:3px solid #bfdbfe;padding-left:18px}.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-size:.88rem;margin:5px 0 12px}
+ul{padding-left:21px;margin:8px 0 0}li{margin:6px 0}li::marker{color:var(--blue)}
+.project p{color:var(--muted);font-size:.93rem}.project .tags{margin-top:14px}.learning{background:#eff6ff;border-color:#bfdbfe}.text-link{display:inline-block;margin-top:10px;font-weight:700}
+.resume-panel{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px;background:#f8fafc;border:1px dashed #cbd5e1;border-radius:10px}.resume-panel strong{display:block}.resume-panel span{font-size:.88rem;color:var(--muted)}.disabled{padding:8px 13px;border-radius:8px;background:#e2e8f0;color:#64748b!important;white-space:nowrap}
+.contact-item small{display:block;color:var(--muted);font-weight:700;font-size:.73rem;letter-spacing:.7px;text-transform:uppercase}.contact-item a,.contact-item span{color:var(--text);font-weight:600;overflow-wrap:anywhere}
+footer{background:var(--navy);color:#cbd5e1;text-align:center;padding:24px 15px;font-size:.86rem}footer p{margin:3px}
+#backToTop{display:none;position:fixed;right:20px;bottom:20px;width:45px;height:45px;border:0;border-radius:50%;background:var(--blue);color:white;font-size:1.2rem;cursor:pointer;box-shadow:0 5px 16px #2563eb55}
+@media(max-width:850px){:root{--header:110px}.header-inner{align-items:flex-start;flex-direction:column;justify-content:center;gap:4px;padding:8px 0}nav{width:100%;overflow-x:auto;justify-content:flex-start;scrollbar-width:none}nav::-webkit-scrollbar{display:none}nav a{flex-shrink:0}}
+@media(max-width:620px){.container{width:calc(100% - 24px);margin-top:16px}.header-inner{width:calc(100% - 24px)}.hero{padding:36px 23px}.card{padding:22px 19px}.stats,.skills,.projects,.contact{grid-template-columns:1fr}.stat{padding:12px 16px}.resume-panel{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
-
 <body>
-
 <header>
-  <div class="header-content center">
-      <h1>Karthikeyan P A</h1>
-      <p>Automation Test Engineer</p>
-
-    <nav>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#more">More</a>
-      <a href="#resume">Resume</a>
-      <a href="#contact">Contact</a>
+  <div class="header-inner">
+    <a class="brand" href="#home"><strong>Karthikeyan P A</strong><small>Automation Test Engineer</small></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#learning">Learning</a><a href="#education">Education</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
 
-<section>
-  
-<div class="card about-hero" id="about">
-  <h2>About Me</h2>
-  <p>
-    I'm an <strong>Automation Test Engineer with 3+ years of experience</strong>
-    in designing and maintaining reliable test automation solutions
-    for enterprise applications. My core expertise includes Selenium WebDriver,
-    Java, TestNG, Maven, and Jenkins CI/CD.
-  </p>
-  <p>
-    I work across UI automation, regression testing, API validation,
-    and document validation, with a focus on reusable frameworks,
-    reduced manual effort, and reliable software releases.
-  </p>
-</div>
+<main class="container" id="home">
+  <section class="hero">
+    <div class="hero-content">
+      <div class="eyebrow">Quality Engineering · Test Automation</div>
+      <h1>Hi, I'm Karthikeyan.</h1>
+      <div class="subtitle">Automation Test Engineer | 4+ Years of Experience</div>
+      <p>I build and maintain reliable test automation solutions using Selenium, Java, TestNG and Jenkins. I enjoy improving regression coverage, reducing repetitive testing effort and helping teams deliver dependable software.</p>
+      <div class="actions"><a class="button primary" href="#projects">Explore My Work</a><a class="button secondary" href="#contact">Get in Touch</a></div>
+    </div>
+  </section>
 
-  
-<div class="card" id="skills">
-  <h2>Technical Skills</h2>
-  <ul>
-    <li><strong>UI Automation:</strong> Selenium WebDriver, Java, TestNG, Page Object Model (POM)</li>
-    <li><strong>Build & Framework Tools:</strong> Maven, JUnit, Apache POI</li>
-    <li><strong>API Testing:</strong> Postman, REST Assured</li>
-    <li><strong>CI/CD & Version Control:</strong> Jenkins, Git, Tortoise Mercurial</li>
-    <li><strong>Other Testing:</strong> Functional, Regression, Smoke, Integration, Security, Performance</li>
-    <li><strong>Test Utilities:</strong> Excel and PDF validation</li>
-    <li><strong>Ways of Working:</strong> Agile/Scrum, test design, debugging, defect analysis</li>
-  </ul>
-</div>
+  <section class="stats" aria-label="Career highlights">
+    <div class="stat"><strong>4+ Years</strong><span>Automation testing experience</span></div>
+    <div class="stat"><strong>300+</strong><span>Regression scripts automated</span></div>
+    <div class="stat"><strong>70%+</strong><span>Regression automation coverage</span></div>
+  </section>
 
+  <section class="card" id="about">
+    <span class="kicker">Introduction</span><h2>About Me</h2>
+    <p>I'm an Automation Test Engineer with <strong>4+ years of experience</strong> in designing, developing and maintaining automation solutions for enterprise applications.</p>
+    <p>My primary expertise includes <strong>Selenium WebDriver, Java, TestNG, Page Object Model (POM), Maven and Jenkins CI/CD</strong>. I have worked on UI automation, regression testing, API validation using Postman, and Excel/PDF document validation.</p>
+    <p>I focus on building maintainable automation frameworks, improving test coverage, reducing repetitive manual effort and supporting reliable software releases. I'm currently expanding my automation skills with Playwright and TypeScript.</p>
+  </section>
 
- <div class="card" id="experience">
-    <h2>Automation Framework Experience</h2>
-    <ul>
-      <li>Hybrid and Data-Driven automation frameworks</li>
-      <li>Selenium + Java + TestNG framework development</li>
-      <li>Page Object Model (POM) architecture</li>
-      <li>Data-driven automation using Apache POI</li>
-      <li>Excel and PDF validation modules</li>
-      <li>Jenkins CI/CD integration</li>
-      <li>API automation using Postman and REST Assured</li>
-    </ul>
- </div>
+  <section class="card" id="skills">
+    <span class="kicker">Technical toolkit</span><h2>Technical Skills</h2>
+    <div class="skills">
+      <div class="skill"><h3>UI Automation</h3><div class="tags"><span class="tag">Selenium WebDriver</span><span class="tag">Java</span><span class="tag">TestNG</span><span class="tag">JUnit</span></div></div>
+      <div class="skill"><h3>Framework & Build</h3><div class="tags"><span class="tag">Page Object Model</span><span class="tag">Data-Driven Framework</span><span class="tag">Hybrid Framework</span><span class="tag">Maven</span></div></div>
+      <div class="skill"><h3>API Testing</h3><div class="tags"><span class="tag">Postman</span><span class="tag">Talend API Tester</span><span class="tag">REST Assured – Learning</span></div></div>
+      <div class="skill"><h3>CI/CD & Version Control</h3><div class="tags"><span class="tag">Jenkins Freestyle</span><span class="tag">Jenkins Pipeline</span><span class="tag">Git</span><span class="tag">Tortoise Mercurial</span></div></div>
+      <div class="skill"><h3>Test Utilities</h3><div class="tags"><span class="tag">Apache POI</span><span class="tag">PDFBox</span><span class="tag">Sikuli</span></div></div>
+      <div class="skill"><h3>Testing & Delivery</h3><div class="tags"><span class="tag">Functional</span><span class="tag">Regression</span><span class="tag">Smoke</span><span class="tag">Integration</span><span class="tag">Security</span><span class="tag">Agile/Scrum</span></div></div>
+    </div>
+  </section>
 
-  <div class="card" id="experience">
-  <h2>Professional Experience</h2>
+  <section class="card" id="experience">
+    <span class="kicker">Career journey</span><h2>Professional Experience</h2>
+    <article class="timeline-item">
+      <h3>Automation Test Engineer</h3>
+      <div class="meta"><span>Nomadia India Pvt. Ltd. · Chennai, India</span><span>December 2022 – Present</span></div>
+      <ul>
+        <li>Developed and maintained a Selenium-Java automation framework using the Page Object Model and TestNG, reducing test maintenance effort by approximately 30%.</li>
+        <li>Automated 300+ regression scripts, achieving more than 70% automation coverage and reducing manual testing effort by 40%.</li>
+        <li>Configured Jenkins Freestyle and Pipeline jobs for scheduled nightly runs and event-triggered test execution.</li>
+        <li>Participated in peer code reviews and framework improvements, contributing to a 30% reduction in script failure rates.</li>
+        <li>Performed API testing using Postman and have been extending API test coverage with REST Assured.</li>
+        <li>Improved locator strategies and parallel test execution to reduce regression cycle execution time.</li>
+        <li>Collaborated with Development, Product, DevOps and Analyst teams in Agile sprints, creating test cases from project requirements.</li>
+        <li>Automated Excel and PDF document-processing validations, reducing related manual effort by approximately 40%.</li>
+      </ul>
+    </article>
+  </section>
 
-  <p><strong>Automation Test Engineer</strong></p>
-  <p><strong>Nomadia India Pvt Ltd</strong> | Dec 2022 – Present | Chennai</p>
+  <section class="card" id="projects">
+    <span class="kicker">Product work</span><h2>Project Experience</h2>
+    <div class="projects">
+      <article class="project">
+        <h3>Territory Manager</h3>
+        <p>A cloud-based sales territory design and balancing application. Worked on functional, regression, API and security testing, along with UI automation and deployment validation.</p>
+        <ul><li>Validated territory creation and balancing workflows.</li><li>Covered workload, duration, revenue, geography and business constraints.</li><li>Automated Excel/PDF-related validation workflows.</li><li>Helped reduce manual testing effort through reusable automation.</li></ul>
+        <div class="tags"><span class="tag">Selenium</span><span class="tag">Java</span><span class="tag">TestNG</span><span class="tag">Jenkins</span><span class="tag">Excel/PDF</span></div>
+      </article>
+      <article class="project">
+        <h3>Toursolver</h3>
+        <p>A cloud-based route planning and optimization application. Worked on manual and automation testing of core route-planning and scheduling modules.</p>
+        <ul><li>Validated route planning and scheduling workflows.</li><li>Covered time, duration, vehicle, capacity and operational constraints.</li><li>Maintained regression automation coverage above 70%.</li><li>Integrated automated regression execution with Jenkins nightly runs.</li></ul>
+        <div class="tags"><span class="tag">Selenium</span><span class="tag">Java</span><span class="tag">Regression</span><span class="tag">API Testing</span><span class="tag">Jenkins</span></div>
+      </article>
+    </div>
+  </section>
 
-  <p>
-    Working as an Automation Test Engineer in a product-based environment, contributing to
-    the quality assurance of large-scale, cloud-based enterprise applications.
-    My role focuses on building reliable automation frameworks, improving regression
-    efficiency, and ensuring stable deployments across releases.
-  </p>
+  <section class="card" id="learning">
+    <span class="kicker">Continuous improvement</span><h2>Learning & Personal Projects</h2>
+    <div class="learning">
+      <h3>Playwright with TypeScript – UI Automation</h3>
+      <p>Building a hands-on automation portfolio using the OrangeHRM demo application. The project focuses on learning TypeScript, Playwright fundamentals and maintainable test architecture.</p>
+      <ul><li>Implemented Page Object Model page classes.</li><li>Created reusable test fixtures and authentication setup.</li><li>Added login, logout and authenticated dashboard test scenarios.</li><li>Configured Playwright test execution and a GitHub Actions workflow.</li></ul>
+      <a class="text-link" href="https://github.com/Karthi-QA/playwright-typescript-automation" target="_blank" rel="noopener noreferrer">View Playwright project on GitHub →</a>
+    </div>
+  </section>
 
-  <ul>
-    <li>
-      Designed and implemented scalable Selenium automation frameworks using
-      Java, TestNG, and Page Object Model (POM) to support long-term maintainability.
-    </li>
+  <section class="card" id="education">
+    <span class="kicker">Academic background</span><h2>Education</h2>
+    <article class="timeline-item"><h3>Bachelor of Science – Computer Science</h3><div class="meta"><span>Alagappa University · Karaikudi</span><span>2019 – 2022</span></div></article>
+  </section>
 
-    <li>
-      Automated critical end-to-end business workflows, significantly reducing manual
-      regression effort and improving release confidence.
-    </li>
+  <section class="card" id="resume">
+    <span class="kicker">Download</span><h2>Resume</h2>
+    <div class="resume-panel"><div><strong>Updated resume</strong><span>The previous resume has been removed. A new PDF will be added here once uploaded.</span></div><span class="disabled" aria-disabled="true">Coming soon</span></div>
+  </section>
 
-    <li>
-      Developed custom data-driven solutions for Excel and PDF validation using
-      Apache POI, helping eliminate repetitive manual verification tasks.
-    </li>
+  <section class="card" id="contact">
+    <span class="kicker">Let's connect</span><h2>Contact</h2>
+    <p class="muted">Feel free to reach out for professional opportunities or automation testing discussions.</p>
+    <div class="contact">
+      <div class="contact-item"><small>Email</small><a href="mailto:knkarthi446@gmail.com">knkarthi446@gmail.com</a></div>
+      <div class="contact-item"><small>Phone</small><a href="tel:+918270476292">+91 8270476292</a></div>
+      <div class="contact-item"><small>Location</small><span>Chennai, India</span></div>
+      <div class="contact-item"><small>GitHub</small><a href="https://github.com/Karthi-QA" target="_blank" rel="noopener noreferrer">github.com/Karthi-QA</a></div>
+    </div>
+  </section>
+</main>
 
-    <li>
-      Performed API testing and automation using REST Assured, Postman, and Talend
-      to validate backend services and integration points.
-    </li>
-
-    <li>
-      Integrated automation suites with Jenkins CI/CD pipelines (freestyle and pipeline jobs)
-      to enable scheduled and on-demand test execution.
-    </li>
-
-    <li>
-      Actively involved in deployment validation activities including login gateways,
-      email/SMS triggers, and critical API health checks.
-    </li>
-
-    <li>
-      Conducted security testing using Burp Suite Professional to identify vulnerabilities
-      and ensure application security standards.
-    </li>
-
-    <li>
-      Collaborated closely with manual QA, developers, and product teams to identify
-      high-priority scenarios and convert them into stable automation scripts.
-    </li>
-
-    <li>
-      Owned defect reporting and tracking using Redmine and Azure DevOps, ensuring
-      clear communication and faster resolution cycles.
-    </li>
-  </ul>
-</div>
-
-
- <div class="card" id="projects">
-  <h2>Projects</h2>
-
-  <p>
-    <strong>Territory Manager</strong> (Dec 2022 – Present)<br>
-  </p>
-
-  <p>
-    Territory Manager is an enterprise-grade solution designed to automatically
-    design and balance sales territories using multiple business criteria such as
-    geography, workload, revenue potential, and constraints. It helps organizations
-    optimize sales coverage, improve fairness, and increase operational efficiency.
-  </p>
-
-  <ul>
-    <li>
-      Automated end-to-end functional and regression test scenarios covering
-      territory creation, balancing logic, and rule-based configurations.
-    </li>
-
-    <li>
-      Built and maintained Selenium automation suites to validate complex
-      multi-criteria calculations and UI-driven workflows.
-    </li>
-
-    <li>
-      Developed Excel and PDF validation automation to verify system-generated
-      outputs, reducing manual validation effort by approximately 40%.
-    </li>
-
-    <li>
-      Actively participated in deployment validation cycles, ensuring application
-      stability across releases.
-    </li>
-  </ul>
-
-  <hr>
-
-  <p>
-    <strong>Toursolver</strong> (Jun 2023 – Present)<br>
-  </p>
-
-  <p>
-    Toursolver is a route optimization and planning solution that uses advanced
-    algorithms to generate efficient routes while considering multiple constraints
-    such as time windows, vehicle capacity, distance, and operational rules.
-    It is widely used in logistics and field service operations.
-  </p>
-
-  <ul>
-    <li>
-      Automated core functional modules including route planning, scheduling,
-      and constraint-based optimization workflows.
-    </li>
-
-    <li>
-      Expanded automation coverage to over 70% of critical regression scenarios,
-      improving test reliability and reducing manual execution time.
-    </li>
-
-    <li>
-      Designed reusable Page Object Model components to support frequent UI changes
-      and evolving business rules.
-    </li>
-
-    <li>
-      Integrated automation test suites with Jenkins to enable nightly and
-      release-based executions.
-    </li>
-
-    <li>
-      Performed API validation to ensure data consistency between UI, services,
-      and optimization engines.
-    </li>
-  </ul>
-</div>
-
-
-  <div class="card" id="more">
-    <h2>Education</h2>
-    <p>B.Sc. Computer Science — Alagappa University (2019 – 2022)</p>
-
- 
-    <h2>Certifications</h2>
-      <p>Java Certification — MaasMind Institute, Chennai</p>
-      <p>Generative AI for Testers - ShiftSync Community </p>
-
-  
-    <h2>Key Strengths</h2>
-    <p>Analytical skills, defect analysis, collaboration, documentation, Adapts quickly to new technologies</p>
- 
-
- 
-    <h2>Languages</h2>
-    <p>English, Tamil, Sourashtra</p>
-  </div>
-
- 
-<div class="card" id="resume">
-  <h2>Resume</h2>
-  <p>
-    <a href="Karthikeyan_PA_Automation.pdf" target="_blank" rel="noopener noreferrer">
-      View / Download Updated Resume (PDF)
-    </a>
-  </p>
-</div>
-
-</section>
-
-<footer>
-  <div class="footer-content" id="contact">
-    <p> 
-      CONTACT ME: 
-      📞 <a href="tel:+918270476292">+91 8270476292</a> |
-      📧 <a href="mailto:knkarthi446@gmail.com">knkarthi446@gmail.com</a> |
-      🔗 <a href="https://www.linkedin.com/in/karthikeyan-p-a-47260a218/" target="_blank">LinkedIn</a>
-    </p>
-  </div>
-</footer>
-<button id="backToTop" title="Back to top">↑</button>
+<footer><p>© <span id="currentYear"></span> Karthikeyan P A</p><p>Automation Test Engineer · Chennai, India</p></footer>
+<button id="backToTop" type="button" aria-label="Back to top" title="Back to top">↑</button>
 
 <script>
-  const navLinks = document.querySelectorAll("nav a");
-  const sections = document.querySelectorAll("section div[id], footer div[id]");
-  const backToTopBtn = document.getElementById("backToTop");
+const navLinks = [...document.querySelectorAll("nav a")];
+const sections = [...document.querySelectorAll("main section[id]")];
+const backToTopButton = document.getElementById("backToTop");
+document.getElementById("currentYear").textContent = new Date().getFullYear();
 
-  function setActiveLink(id) {
-    navLinks.forEach(link => {
-      link.classList.remove("active");
-      if (link.getAttribute("href") === "#" + id) {
-        link.classList.add("active");
-      }
-    });
-  }
-
-  /* Handle nav click (IMPORTANT for short sections like More & Contact) */
+function setActiveLink(id) {
   navLinks.forEach(link => {
-    link.addEventListener("click", () => {
-      const targetId = link.getAttribute("href").substring(1);
-      setActiveLink(targetId);
-    });
+    const active = link.getAttribute("href") === `#${id}`;
+    link.classList.toggle("active", active);
+    if (active) link.setAttribute("aria-current", "location");
+    else link.removeAttribute("aria-current");
   });
+}
 
-  /* Handle scroll */
-  window.addEventListener("scroll", () => {
-    let current = "";
+const observer = new IntersectionObserver(entries => {
+  const visible = entries.filter(entry => entry.isIntersecting)
+    .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+  if (visible.length) setActiveLink(visible[0].target.id);
+}, { rootMargin: "-18% 0px -62% 0px", threshold: [0, 0.1, 0.25, 0.5] });
 
-    sections.forEach(section => {
-      const sectionTop = section.offsetTop - 130;
-      if (window.scrollY >= sectionTop) {
-        current = section.getAttribute("id");
-      }
-    });
+sections.forEach(section => observer.observe(section));
+navLinks.forEach(link => link.addEventListener("click", () => setActiveLink(link.getAttribute("href").slice(1))));
 
-    if (current) {
-      setActiveLink(current);
-    }
-
-    /* Back to Top visibility */
-    if (window.scrollY > 300) {
-      backToTopBtn.style.display = "block";
-    } else {
-      backToTopBtn.style.display = "none";
-    }
-  });
-
-  /* Back to Top click */
-  backToTopBtn.addEventListener("click", () => {
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth"
-    });
-  });
+function updateBackToTop() {
+  backToTopButton.style.display = window.scrollY > 350 ? "block" : "none";
+}
+window.addEventListener("scroll", updateBackToTop, { passive: true });
+backToTopButton.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+updateBackToTop();
 </script>
-  
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
